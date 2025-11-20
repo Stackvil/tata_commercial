@@ -1,0 +1,14 @@
+<svg width="800" height="600" viewBox="0 0 800 600" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <rect width="800" height="600" fill="#f3f4f6"/>
+  <rect x="200" y="250" width="400" height="200" rx="10" fill="#e5e7eb" stroke="#9ca3af" stroke-width="2"/>
+  <circle cx="280" cy="450" r="40" fill="#9ca3af"/>
+  <circle cx="280" cy="450" r="25" fill="#e5e7eb"/>
+  <circle cx="520" cy="450" r="40" fill="#9ca3af"/>
+  <circle cx="520" cy="450" r="25" fill="#e5e7eb"/>
+  <rect x="220" y="180" width="160" height="120" rx="5" fill="#d1d5db"/>
+  <polygon points="400,300 500,250 600,300 600,400 400,400" fill="#d1d5db"/>
+  <path d="M350 300 L450 300 L450 320 L350 320 Z" fill="#9ca3af"/>
+  <text x="400" y="320" font-family="Arial, sans-serif" font-size="24" fill="#6b7280" text-anchor="middle" font-weight="bold">TATA</text>
+  <text x="400" y="380" font-family="Arial, sans-serif" font-size="16" fill="#6b7280" text-anchor="middle">Commercial Vehicle</text>
+</svg>
+
