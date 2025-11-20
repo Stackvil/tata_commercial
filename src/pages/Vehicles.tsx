@@ -35,24 +35,24 @@ const Vehicles = () => {
 
   return (
     <div className="min-h-screen premium-gradient">
-      {/* Header - Premium Design */}
-      <section className="bg-black text-white py-20 border-b border-gray-800">
-        <div className="container mx-auto px-4">
-          <h1 className="text-5xl md:text-6xl font-black mb-6 tracking-tight">Our Vehicle Collection</h1>
-          <div className="w-24 h-1 bg-red-500 mb-6"></div>
-          <p className="text-xl text-gray-300 max-w-2xl font-light leading-relaxed">
+      {/* Header - Premium Design, Mobile Optimized */}
+      <section className="bg-black text-white py-12 sm:py-16 md:py-20 border-b border-gray-800">
+        <div className="container mx-auto px-3 sm:px-4 lg:px-6">
+          <h1 className="text-3xl sm:text-4xl md:text-5xl lg:text-6xl font-black mb-4 sm:mb-6 tracking-tight px-2">Our Vehicle Collection</h1>
+          <div className="w-20 sm:w-24 h-1 bg-red-500 mb-4 sm:mb-6"></div>
+          <p className="text-base sm:text-lg md:text-xl text-gray-300 max-w-2xl font-light leading-relaxed px-2">
             Explore our comprehensive range of premium Tata commercial vehicles designed for every business
             need
           </p>
         </div>
       </section>
 
-      {/* Filters and Controls - Premium Design */}
-      <section className="bg-black/95 backdrop-blur-md shadow-xl sticky top-20 z-40 border-b border-gray-800">
-        <div className="container mx-auto px-4 py-4">
-          <div className="flex flex-col md:flex-row items-start md:items-center justify-between gap-4">
+      {/* Filters and Controls - Premium Design, Mobile Optimized */}
+      <section className="bg-black/95 backdrop-blur-md shadow-xl sticky top-[60px] sm:top-20 z-40 border-b border-gray-800">
+        <div className="container mx-auto px-3 sm:px-4 lg:px-6 py-3 sm:py-4">
+          <div className="flex flex-col md:flex-row items-start md:items-center justify-between gap-3 sm:gap-4">
             {/* Category Filters */}
-            <div className="flex flex-wrap items-center gap-2">
+            <div className="flex flex-wrap items-center gap-2 w-full md:w-auto overflow-x-auto pb-2 md:pb-0 -mx-3 sm:mx-0 px-3 sm:px-0">
               <Filter className="h-5 w-5 text-gray-400 mr-2" />
               <button
                 onClick={() => setSelectedCategory('all')}
@@ -104,14 +104,14 @@ const Vehicles = () => {
         </div>
       </section>
 
-      {/* Vehicle Grid/List - Premium Design */}
-      <section className="container mx-auto px-4 py-16 premium-gradient">
-        <div className="mb-10 flex items-center justify-between border-b border-gray-800 pb-6">
+      {/* Vehicle Grid/List - Premium Design, Mobile Optimized */}
+      <section className="container mx-auto px-3 sm:px-4 lg:px-6 py-8 sm:py-12 md:py-16 premium-gradient">
+        <div className="mb-6 sm:mb-8 md:mb-10 flex flex-col sm:flex-row items-start sm:items-center justify-between gap-3 sm:gap-4 border-b border-gray-800 pb-4 sm:pb-6">
           <div>
-            <h2 className="text-3xl md:text-4xl font-black text-white tracking-tight mb-2">
+            <h2 className="text-2xl sm:text-3xl md:text-4xl font-black text-white tracking-tight mb-1 sm:mb-2">
               {categoryNames[selectedCategory] || 'All Vehicles'}
             </h2>
-            <p className="text-gray-400 font-light uppercase tracking-wide text-sm">
+            <p className="text-gray-400 font-light uppercase tracking-wide text-xs sm:text-sm">
               {filteredVehicles.length} vehicle{filteredVehicles.length !== 1 ? 's' : ''} found
             </p>
           </div>

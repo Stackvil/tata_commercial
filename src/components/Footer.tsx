@@ -6,8 +6,8 @@ const Footer = () => {
 
   return (
     <footer className="bg-black text-gray-300 border-t border-gray-800">
-      <div className="container mx-auto px-4 py-16">
-        <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-12">
+      <div className="container mx-auto px-3 sm:px-4 lg:px-6 py-8 sm:py-12 md:py-16">
+        <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-8 sm:gap-10 md:gap-12">
           {/* Company Info */}
           <div className="space-y-6">
             <Link to="/" className="inline-block">

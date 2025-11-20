@@ -56,11 +56,11 @@ const VehicleDetail = () => {
 
   return (
     <div className="min-h-screen bg-white" style={{ background: 'linear-gradient(to bottom, #ffffff 0%, #f9fafb 100%)' }}>
-      {/* Hero Section - Large Model Number Background + Main Image */}
-      <section className="relative min-h-[90vh] flex items-center justify-center overflow-hidden bg-gradient-to-br from-gray-50 to-white">
+      {/* Hero Section - Large Model Number Background + Main Image, Mobile Optimized */}
+      <section className="relative min-h-[70vh] sm:min-h-[80vh] md:min-h-[90vh] flex items-center justify-center overflow-hidden bg-gradient-to-br from-gray-50 to-white">
         {/* Background Model Number */}
         <div className="absolute inset-0 flex items-center justify-center pointer-events-none">
-          <h1 className="text-[300px] sm:text-[400px] md:text-[500px] lg:text-[600px] font-black text-gray-100 select-none" style={{ fontFamily: 'Inter, sans-serif', fontWeight: 900, letterSpacing: '-0.02em' }}>
+          <h1 className="text-[150px] sm:text-[250px] md:text-[400px] lg:text-[500px] xl:text-[600px] font-black text-gray-100 select-none" style={{ fontFamily: 'Inter, sans-serif', fontWeight: 900, letterSpacing: '-0.02em' }}>
             {modelNumber}
           </h1>
         </div>
@@ -76,9 +76,9 @@ const VehicleDetail = () => {
           </Link>
         </div>
 
-        {/* Main Vehicle Image */}
-        <div className="relative z-10 w-full max-w-7xl mx-auto px-4 pt-24 pb-12">
-          <div className="relative h-[500px] sm:h-[600px] md:h-[700px] flex items-center justify-center">
+        {/* Main Vehicle Image, Mobile Optimized */}
+        <div className="relative z-10 w-full max-w-7xl mx-auto px-3 sm:px-4 lg:px-6 pt-12 sm:pt-16 md:pt-24 pb-8 sm:pb-12">
+          <div className="relative h-[300px] sm:h-[400px] md:h-[500px] lg:h-[600px] xl:h-[700px] flex items-center justify-center">
             {vehicle.images && vehicle.images[selectedImageIndex] && (
               <img
                 src={vehicle.images[selectedImageIndex]}
@@ -91,12 +91,12 @@ const VehicleDetail = () => {
             )}
           </div>
 
-          {/* Vehicle Name and Category Badge */}
-          <div className="mt-8 text-center">
-            <div className="inline-block bg-black text-white px-6 py-2 rounded-full mb-4 text-sm font-semibold uppercase tracking-wide">
+          {/* Vehicle Name and Category Badge, Mobile Optimized */}
+          <div className="mt-6 sm:mt-8 text-center px-3">
+            <div className="inline-block bg-black text-white px-4 sm:px-6 py-1.5 sm:py-2 rounded-full mb-3 sm:mb-4 text-xs sm:text-sm font-semibold uppercase tracking-wide">
               {vehicle.category}
             </div>
-            <h2 className="text-4xl sm:text-5xl md:text-6xl font-bold text-black mb-4 tracking-tight">
+            <h2 className="text-2xl sm:text-3xl md:text-4xl lg:text-5xl xl:text-6xl font-bold text-black mb-3 sm:mb-4 tracking-tight leading-tight">
               {vehicle.name}
             </h2>
             {vehicle.popular && (

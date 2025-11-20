@@ -3,36 +3,36 @@ import { Target, Eye, Award, Users, Truck, Shield, Zap, TrendingUp } from 'lucid
 const About = () => {
   return (
     <div className="bg-white min-h-screen">
-      {/* Hero Header Section */}
-      <section className="relative h-[500px] bg-gradient-to-br from-gray-900 via-gray-800 to-black text-white overflow-hidden">
+      {/* Hero Header Section, Mobile Optimized */}
+      <section className="relative h-[350px] sm:h-[400px] md:h-[450px] lg:h-[500px] bg-gradient-to-br from-gray-900 via-gray-800 to-black text-white overflow-hidden">
         {/* Background with Gradient */}
         <div className="absolute inset-0 bg-gradient-to-br from-gray-900/95 via-gray-800/95 to-black/95" />
         
         {/* Content */}
         <div className="relative z-10 h-full flex items-center justify-center">
-          <div className="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
-            <h1 className="text-5xl sm:text-6xl md:text-7xl lg:text-8xl font-black mb-6 text-white tracking-tight">
+          <div className="max-w-6xl mx-auto px-3 sm:px-4 lg:px-8 text-center">
+            <h1 className="text-3xl sm:text-4xl md:text-5xl lg:text-6xl xl:text-7xl 2xl:text-8xl font-black mb-4 sm:mb-6 text-white tracking-tight px-2">
               ABOUT US
             </h1>
-            <div className="w-24 h-1 bg-red-600 mx-auto mb-6"></div>
-            <p className="text-xl sm:text-2xl text-gray-200 font-light max-w-3xl mx-auto">
-              Your Trusted Partner for Premium Commercial Vehicles
+            <div className="w-20 sm:w-24 h-1 bg-red-600 mx-auto mb-4 sm:mb-6"></div>
+            <p className="text-base sm:text-lg md:text-xl lg:text-2xl text-gray-200 font-light max-w-3xl mx-auto px-4">
+              Your Trusted Partner for Premium Commercial Vehicles in Vijayawada
             </p>
           </div>
         </div>
       </section>
 
-      {/* Main About Section with Images */}
-      <section className="py-20 bg-white">
-        <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-          <div className="grid grid-cols-1 lg:grid-cols-2 gap-12 items-center mb-20">
+      {/* Main About Section with Images, Mobile Optimized */}
+      <section className="py-12 sm:py-16 md:py-20 bg-white">
+        <div className="max-w-7xl mx-auto px-3 sm:px-4 lg:px-8">
+          <div className="grid grid-cols-1 lg:grid-cols-2 gap-8 sm:gap-10 md:gap-12 items-center mb-12 sm:mb-16 md:mb-20">
             {/* Left - Content */}
-            <div>
-              <h2 className="text-4xl md:text-5xl font-black text-black mb-6 tracking-tight">
+            <div className="order-2 lg:order-1">
+              <h2 className="text-3xl sm:text-4xl md:text-5xl font-black text-black mb-4 sm:mb-6 tracking-tight">
                 Our Story
               </h2>
-              <div className="w-24 h-1 bg-red-600 mb-8" />
-              <div className="space-y-6 text-lg text-gray-700 leading-relaxed">
+              <div className="w-20 sm:w-24 h-1 bg-red-600 mb-6 sm:mb-8" />
+              <div className="space-y-4 sm:space-y-6 text-base sm:text-lg text-gray-700 leading-relaxed">
                 <p>
                   Tata Commercial Vehicles is your trusted partner for premium commercial vehicles. 
                   We offer a comprehensive range of reliable and efficient Tata vehicles designed to 
@@ -51,12 +51,12 @@ const About = () => {
               </div>
             </div>
 
-            {/* Right - Large Image */}
-            <div className="relative rounded-2xl overflow-hidden shadow-2xl">
+            {/* Right - Large Image, Mobile Optimized */}
+            <div className="relative rounded-xl sm:rounded-2xl overflow-hidden shadow-2xl order-1 lg:order-2">
               <img
                 src="/images/about/1.png"
-                alt="Tata Commercial Vehicles - Our Story"
-                className="w-full h-[500px] object-cover"
+                alt="Best Tata Commercial Vehicles Dealer in Vijayawada - Top Service Provider"
+                className="w-full h-[300px] sm:h-[400px] md:h-[450px] lg:h-[500px] object-cover"
                 onError={(e) => {
                   const target = e.target as HTMLImageElement;
                   target.src = 'https://images.unsplash.com/photo-1558618666-fcd25c85cd64?w=800&h=600&fit=crop';
@@ -65,12 +65,12 @@ const About = () => {
             </div>
           </div>
 
-          {/* Image Gallery Grid */}
-          <div className="grid grid-cols-2 md:grid-cols-4 gap-6 mb-20">
-            <div className="relative h-64 rounded-xl overflow-hidden shadow-lg hover:shadow-xl transition-shadow">
+          {/* Image Gallery Grid, Mobile Optimized */}
+          <div className="grid grid-cols-2 sm:grid-cols-2 md:grid-cols-4 gap-3 sm:gap-4 md:gap-6 mb-12 sm:mb-16 md:mb-20">
+            <div className="relative h-40 sm:h-48 md:h-56 lg:h-64 rounded-lg sm:rounded-xl overflow-hidden shadow-lg hover:shadow-xl transition-shadow active:scale-95">
               <img
                 src="/images/about/2.png"
-                alt="Tata Vehicle"
+                alt="Tata Commercial Vehicles - Best Dealer in Vijayawada"
                 className="w-full h-full object-cover hover:scale-110 transition-transform duration-500"
                 onError={(e) => {
                   const target = e.target as HTMLImageElement;
@@ -78,10 +78,10 @@ const About = () => {
                 }}
               />
             </div>
-            <div className="relative h-64 rounded-xl overflow-hidden shadow-lg hover:shadow-xl transition-shadow">
+            <div className="relative h-40 sm:h-48 md:h-56 lg:h-64 rounded-lg sm:rounded-xl overflow-hidden shadow-lg hover:shadow-xl transition-shadow active:scale-95">
               <img
                 src="/tata/tata_ace/ACE CNG 2.0(Bi-Fuel)/2.png"
-                alt="Tata Vehicle"
+                alt="Tata Ace CNG - Top Service Provider in Vijayawada"
                 className="w-full h-full object-cover hover:scale-110 transition-transform duration-500"
                 onError={(e) => {
                   const target = e.target as HTMLImageElement;
@@ -89,10 +89,10 @@ const About = () => {
                 }}
               />
             </div>
-            <div className="relative h-64 rounded-xl overflow-hidden shadow-lg hover:shadow-xl transition-shadow">
+            <div className="relative h-40 sm:h-48 md:h-56 lg:h-64 rounded-lg sm:rounded-xl overflow-hidden shadow-lg hover:shadow-xl transition-shadow active:scale-95">
               <img
                 src="/tata/tata_ace/Ace HT+/2.png"
-                alt="Tata Vehicle"
+                alt="Tata Ace HT+ - Best Commercial Vehicle in Vijayawada"
                 className="w-full h-full object-cover hover:scale-110 transition-transform duration-500"
                 onError={(e) => {
                   const target = e.target as HTMLImageElement;
@@ -100,10 +100,10 @@ const About = () => {
                 }}
               />
             </div>
-            <div className="relative h-64 rounded-xl overflow-hidden shadow-lg hover:shadow-xl transition-shadow">
+            <div className="relative h-40 sm:h-48 md:h-56 lg:h-64 rounded-lg sm:rounded-xl overflow-hidden shadow-lg hover:shadow-xl transition-shadow active:scale-95">
               <img
                 src="/tata/tata_ace/Ace Pro Bi-fuel/1.png"
-                alt="Tata Vehicle"
+                alt="Tata Ace Pro - Premium Commercial Vehicle in Vijayawada"
                 className="w-full h-full object-cover hover:scale-110 transition-transform duration-500"
                 onError={(e) => {
                   const target = e.target as HTMLImageElement;

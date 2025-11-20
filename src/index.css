@@ -7,16 +7,40 @@
     @apply bg-gray-900 text-white;
     font-family: 'Inter', system-ui, sans-serif;
     background: linear-gradient(to bottom, #1f2937 0%, #111827 100%);
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+    text-rendering: optimizeLegibility;
+    /* Mobile optimizations */
+    -webkit-tap-highlight-color: transparent;
+    touch-action: manipulation;
   }
   
   html {
     scroll-behavior: smooth;
+    /* Mobile viewport fix */
+    -webkit-text-size-adjust: 100%;
+    -moz-text-size-adjust: 100%;
+    -ms-text-size-adjust: 100%;
+    text-size-adjust: 100%;
   }
 
   h1, h2, h3, h4, h5, h6 {
     font-family: 'Inter', system-ui, sans-serif;
     font-weight: 700;
     letter-spacing: -0.02em;
+    /* Better text rendering on mobile */
+    -webkit-font-smoothing: antialiased;
+  }
+  
+  /* Mobile touch targets - minimum 44x44px */
+  button, a, [role="button"] {
+    min-height: 44px;
+    min-width: 44px;
+  }
+  
+  /* Better scrolling on mobile */
+  * {
+    -webkit-overflow-scrolling: touch;
   }
   
   /* Premium luxury theme colors */

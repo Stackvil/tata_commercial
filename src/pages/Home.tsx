@@ -56,7 +56,7 @@ const Home = () => {
 
   return (
     <div style={{ margin: 0, padding: 0, overflow: 'hidden' }}>
-      {/* Hero Section - ONLY Video, NO Layers, NO Content, NO Overlays */}
+      {/* Hero Section - ONLY Video, Mobile Optimized */}
       <video
         ref={videoRef}
         src="/videos/videoplayback.mp4"
@@ -74,32 +74,34 @@ const Home = () => {
           outline: 'none',
           backgroundColor: '#000000',
           background: '#000000',
+          minHeight: '100dvh', // Dynamic viewport height for mobile
         }}
+        preload="auto"
       >
         Your browser does not support the video tag.
       </video>
       
       <div style={{ background: 'transparent' }}>
 
-      {/* Stats Section - Premium Design */}
-      <section className="py-16 bg-gray-900">
-        <div className="container mx-auto px-4">
-          <div className="grid grid-cols-2 md:grid-cols-4 gap-8 max-w-6xl mx-auto">
-            <div className="bg-gray-800/50 backdrop-blur-sm rounded-xl p-8 text-center border border-gray-700/50 hover:border-red-500/50 transition-all duration-300 hover:transform hover:scale-105">
-              <div className="text-5xl font-black mb-3 text-white">{tataVehicles.length}+</div>
-              <div className="text-gray-300 font-medium uppercase tracking-wide text-sm">Vehicle Models</div>
+      {/* Stats Section - Premium Design, Mobile Optimized */}
+      <section className="py-8 sm:py-12 md:py-16 bg-gray-900">
+        <div className="container mx-auto px-3 sm:px-4 lg:px-6">
+          <div className="grid grid-cols-2 md:grid-cols-4 gap-4 sm:gap-6 md:gap-8 max-w-6xl mx-auto">
+            <div className="bg-gray-800/50 backdrop-blur-sm rounded-lg sm:rounded-xl p-4 sm:p-6 md:p-8 text-center border border-gray-700/50 hover:border-red-500/50 transition-all duration-300 hover:transform hover:scale-105 active:scale-95">
+              <div className="text-3xl sm:text-4xl md:text-5xl font-black mb-2 sm:mb-3 text-white">{tataVehicles.length}+</div>
+              <div className="text-gray-300 font-medium uppercase tracking-wide text-xs sm:text-sm leading-tight">Vehicle Models</div>
             </div>
-            <div className="bg-gray-800/50 backdrop-blur-sm rounded-xl p-8 text-center border border-gray-700/50 hover:border-red-500/50 transition-all duration-300 hover:transform hover:scale-105">
-              <div className="text-5xl font-black mb-3 text-white">30+</div>
-              <div className="text-gray-300 font-medium uppercase tracking-wide text-sm">Years Experience</div>
+            <div className="bg-gray-800/50 backdrop-blur-sm rounded-lg sm:rounded-xl p-4 sm:p-6 md:p-8 text-center border border-gray-700/50 hover:border-red-500/50 transition-all duration-300 hover:transform hover:scale-105 active:scale-95">
+              <div className="text-3xl sm:text-4xl md:text-5xl font-black mb-2 sm:mb-3 text-white">30+</div>
+              <div className="text-gray-300 font-medium uppercase tracking-wide text-xs sm:text-sm leading-tight">Years Experience</div>
             </div>
-            <div className="bg-gray-800/50 backdrop-blur-sm rounded-xl p-8 text-center border border-gray-700/50 hover:border-red-500/50 transition-all duration-300 hover:transform hover:scale-105">
-              <div className="text-5xl font-black mb-3 text-white">50K+</div>
-              <div className="text-gray-300 font-medium uppercase tracking-wide text-sm">Happy Customers</div>
+            <div className="bg-gray-800/50 backdrop-blur-sm rounded-lg sm:rounded-xl p-4 sm:p-6 md:p-8 text-center border border-gray-700/50 hover:border-red-500/50 transition-all duration-300 hover:transform hover:scale-105 active:scale-95">
+              <div className="text-3xl sm:text-4xl md:text-5xl font-black mb-2 sm:mb-3 text-white">50K+</div>
+              <div className="text-gray-300 font-medium uppercase tracking-wide text-xs sm:text-sm leading-tight">Happy Customers</div>
             </div>
-            <div className="bg-gray-800/50 backdrop-blur-sm rounded-xl p-8 text-center border border-gray-700/50 hover:border-red-500/50 transition-all duration-300 hover:transform hover:scale-105">
-              <div className="text-5xl font-black mb-3 text-white">100+</div>
-              <div className="text-gray-300 font-medium uppercase tracking-wide text-sm">Service Centers</div>
+            <div className="bg-gray-800/50 backdrop-blur-sm rounded-lg sm:rounded-xl p-4 sm:p-6 md:p-8 text-center border border-gray-700/50 hover:border-red-500/50 transition-all duration-300 hover:transform hover:scale-105 active:scale-95">
+              <div className="text-3xl sm:text-4xl md:text-5xl font-black mb-2 sm:mb-3 text-white">100+</div>
+              <div className="text-gray-300 font-medium uppercase tracking-wide text-xs sm:text-sm leading-tight">Service Centers</div>
             </div>
           </div>
         </div>
@@ -162,17 +164,17 @@ const Home = () => {
         </div>
       </section>
 
-      {/* Features Section - Premium Design */}
-      <section className="py-20 premium-gradient">
-        <div className="container mx-auto px-4">
-          <div className="text-center mb-16">
-            <h2 className="text-5xl md:text-6xl font-black text-white mb-6 tracking-tight">Why Choose Tata Commercial?</h2>
-            <div className="w-24 h-1 bg-red-500 mx-auto mb-6"></div>
-            <p className="text-xl text-gray-300 max-w-2xl mx-auto font-light">
+      {/* Features Section - Premium Design, Mobile Optimized */}
+      <section className="py-12 sm:py-16 md:py-20 premium-gradient">
+        <div className="container mx-auto px-3 sm:px-4 lg:px-6">
+          <div className="text-center mb-10 sm:mb-12 md:mb-16">
+            <h2 className="text-3xl sm:text-4xl md:text-5xl lg:text-6xl font-black text-white mb-4 sm:mb-6 tracking-tight px-2">Why Choose Tata Commercial?</h2>
+            <div className="w-20 sm:w-24 h-1 bg-red-500 mx-auto mb-4 sm:mb-6"></div>
+            <p className="text-base sm:text-lg md:text-xl text-gray-300 max-w-2xl mx-auto font-light px-4">
               Experience excellence in every mile with our premium commercial vehicles
             </p>
           </div>
-          <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-8 max-w-7xl mx-auto">
+          <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6 sm:gap-8 max-w-7xl mx-auto">
             {features.map((feature, index) => (
               <div
                 key={index}
@@ -189,17 +191,17 @@ const Home = () => {
         </div>
       </section>
 
-      {/* Categories Section - Premium Design */}
-      <section className="py-20 bg-black">
-        <div className="container mx-auto px-4">
-          <div className="text-center mb-16">
-            <h2 className="text-5xl md:text-6xl font-black text-white mb-6 tracking-tight">Our Vehicle Categories</h2>
-            <div className="w-24 h-1 bg-red-500 mx-auto mb-6"></div>
-            <p className="text-xl text-gray-300 max-w-2xl mx-auto font-light">
+      {/* Categories Section - Premium Design, Mobile Optimized */}
+      <section className="py-12 sm:py-16 md:py-20 bg-black">
+        <div className="container mx-auto px-3 sm:px-4 lg:px-6">
+          <div className="text-center mb-10 sm:mb-12 md:mb-16">
+            <h2 className="text-3xl sm:text-4xl md:text-5xl lg:text-6xl font-black text-white mb-4 sm:mb-6 tracking-tight px-2">Our Vehicle Categories</h2>
+            <div className="w-20 sm:w-24 h-1 bg-red-500 mx-auto mb-4 sm:mb-6"></div>
+            <p className="text-base sm:text-lg md:text-xl text-gray-300 max-w-2xl mx-auto font-light px-4">
               Explore our comprehensive range of premium commercial vehicles
             </p>
           </div>
-          <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-8 max-w-7xl mx-auto">
+          <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-4 sm:gap-6 md:gap-8 max-w-7xl mx-auto">
             {categories.map((category) => {
               const info = categoryInfo[category]
               if (!info) return null
@@ -226,17 +228,17 @@ const Home = () => {
         </div>
       </section>
 
-      {/* Popular Vehicles Section - Premium Design */}
-      <section className="py-20 premium-gradient text-white">
-        <div className="container mx-auto px-4">
-          <div className="text-center mb-16">
-            <h2 className="text-5xl md:text-6xl font-black mb-6 tracking-tight">Popular Vehicles</h2>
-            <div className="w-24 h-1 bg-red-500 mx-auto mb-6"></div>
-            <p className="text-xl text-gray-300 max-w-2xl mx-auto font-light">
+      {/* Popular Vehicles Section - Premium Design, Mobile Optimized */}
+      <section className="py-12 sm:py-16 md:py-20 premium-gradient text-white">
+        <div className="container mx-auto px-3 sm:px-4 lg:px-6">
+          <div className="text-center mb-10 sm:mb-12 md:mb-16">
+            <h2 className="text-3xl sm:text-4xl md:text-5xl lg:text-6xl font-black mb-4 sm:mb-6 tracking-tight px-2">Popular Vehicles</h2>
+            <div className="w-20 sm:w-24 h-1 bg-red-500 mx-auto mb-4 sm:mb-6"></div>
+            <p className="text-base sm:text-lg md:text-xl text-gray-300 max-w-2xl mx-auto font-light px-4">
               Check out our most popular commercial vehicles
             </p>
           </div>
-          <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+          <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-4 sm:gap-6 md:gap-8">
             {popularVehicles.map((vehicle) => (
               <Link
                 key={vehicle.id}

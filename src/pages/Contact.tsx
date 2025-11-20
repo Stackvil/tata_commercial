@@ -46,8 +46,8 @@ ${formData.message}`
 
   return (
     <div className="premium-gradient pattern-diamond min-h-screen">
-      {/* Header Section - Premium Design */}
-      <section className="relative h-[300px] sm:h-[400px] md:h-[500px] bg-black text-white overflow-hidden">
+      {/* Header Section - Premium Design, Mobile Optimized */}
+      <section className="relative h-[280px] sm:h-[350px] md:h-[400px] lg:h-[500px] bg-black text-white overflow-hidden">
         {/* Background Image */}
         <div className="absolute inset-0 z-0">
           <img
@@ -74,10 +74,10 @@ ${formData.message}`
         </div>
       </section>
 
-      {/* Contact Information and Form - Premium Design */}
-      <section className="py-8 sm:py-12 md:py-16 premium-gradient">
-        <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-          <div className="grid grid-cols-1 lg:grid-cols-2 gap-8 sm:gap-10 md:gap-12">
+      {/* Contact Information and Form - Premium Design, Mobile Optimized */}
+      <section className="py-6 sm:py-8 md:py-12 lg:py-16 premium-gradient">
+        <div className="max-w-7xl mx-auto px-3 sm:px-4 lg:px-8">
+          <div className="grid grid-cols-1 lg:grid-cols-2 gap-6 sm:gap-8 md:gap-10 lg:gap-12">
             {/* Contact Information */}
             <div>
               <h2 className="text-2xl sm:text-3xl md:text-4xl font-bold text-white mb-4 sm:mb-6">Get in Touch</h2>
